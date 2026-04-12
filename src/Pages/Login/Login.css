@@ -1,0 +1,139 @@
+.all{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.158), rgba(0, 0, 0, 0.199)), url(https://th.bing.com/th/id/R.67621a2dd0f98864c7ca6d32b5254ec0?rik=cXImjxIhw8WmiQ&pid=ImgRaw&r=0);
+  background-position: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+.co {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  max-width: 600px;
+  padding:40px  20px;
+}
+
+.role-selection {
+  background-color: transparent;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 100%;
+  margin-top: 140px;
+  backdrop-filter: blur(33px);
+  border: 1px solid aqua;
+  border-radius: 10px;
+}
+
+.role-selection h2 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.role-selection button {
+  margin: 10px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  background-color: #F45104;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.role-selection button:hover {
+  background-color: red;
+}
+ 
+.login-box {
+  background:transparent;
+  padding: 30px;
+  flex: 1;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  backdrop-filter: blur(33px);
+  border: 1px solid #F45104;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.form-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #F45104;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Labels & Inputs */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border 0.3s;
+  font-size: 18px;
+  background-color: rgba(85, 52, 52, 0.479);
+  color: white;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #e61f1f;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.363);
+  color: rgb(10, 4, 4);
+}
+
+/* Submit Button */
+input[type="submit"] {
+  width: 100%;
+  background-color:#F45104 ;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #e61f1f;
+}
+
+/* Back link */
+.back {
+  margin-top: 15px;
+  cursor: pointer;
+  color: #ffffff;
+  text-align: center;
+  font-size: 14px;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.back:hover {
+  color: rgb(0, 0, 0);
+}
+
+
+.hr{
+  border: 1px solid #fffffffa;
+  }

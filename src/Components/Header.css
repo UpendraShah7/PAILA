@@ -1,0 +1,11 @@
+
+.img1{
+    height: 60px;
+    width: 130px;
+}
+.aa{color: #ffffff; text-decoration: none;font-weight: 700;}
+.aaaa{padding-top: 10px;}
+.aa:hover{text-shadow: 0px 1px 10px rgb(0, 0, 0);}
+.aa.active{color:rgb(255, 255, 255);text-shadow: 0 0px 5px aqua;}
+
+header{background-color:#F45104; position: sticky; top: 0px;left: 0px;}

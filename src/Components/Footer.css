@@ -1,0 +1,18 @@
+.copyr {
+    border-top: 1px solid white;
+    background-color: #F45104;
+}
+
+.imgl {
+    height: 70px;
+    width: 140px;
+}
+.qla{text-decoration: none; color: white;}
+.ff,.ii,.yy,.tt{color: white;}
+.ff:hover,.ii:hover,.yy:hover,.tt:hover{transform: scale(1.15);}
+
+footer{
+    margin-top: 20px;
+    background-color: #F45104;
+}
+

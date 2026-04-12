@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 5px 20px 5px 5px;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f5c518;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1610997686651-98492fd08108?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG9raGFyYSUyMG5lcGFsfGVufDB8fDB8fHww');
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: white;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.read-more-btn {
+  padding: 12px 25px;
+  background-color: #e61f1f;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.read-more-btn:hover {
+  background-color:orangered;
+}
+
+/* About Section */
+.about-section {
+  background-color: linear-gradient(rgba(128, 86, 86, 0.664), rgba(134, 84, 84, 0.651));
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  position: relative;
+  color: orangered;
+}
+
+.about-section .overlay {
+  background:rgba(255, 255, 255, 0.466);
+  padding: 60px 20px;
+}
+
+.about-section .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #F45104;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.trekking-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: black;
+}
+
+.trekking-list li {
+  margin-bottom: 16px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.imgg{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-right: 25px;
+}
+
+.trekking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.trekking-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.trekking-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.trekking-item img.imgg {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.trekking-item p {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.btnb{
+  color: white;
+  padding: 5px 10px;
+  background-color: orangered;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  position: absolute;
+  right: 35%;
+}
+.btnb:hover {
+  background-color: #e61f1f;
+  color: white;
+}
+
+.bobo{
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.651);
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-top: 40px;
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: bold;
+  color: black;
+  font-size: 1.2rem;
+  animation: ani 1s infinite;
+}
+
+@keyframes ani {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+

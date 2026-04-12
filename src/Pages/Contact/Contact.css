@@ -1,0 +1,188 @@
+.coinfo {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.cooo{
+    max-width: 400px;
+    margin: auto;
+}
+.coinfo h2 {
+    color: orangered;
+    margin: 40px 0 15px 0;
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #34495e;
+    font-weight: 700;
+    font-size: 1.6rem;
+    padding-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+    background: url('/src/assets/logo.jpg');
+    background-blend-mode: lighten;
+    background-size: fit;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(255, 0, 0, 0.15);
+    padding: 20px 25px;
+    max-width: 400px;
+}
+
+.contact-info ul li {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background-color 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: default;
+}
+
+.contact-info ul li:hover {
+    background-color: #ffe6e6;
+}
+
+.contact-info ul li strong {
+    min-width: 90px;
+    color: #ff0000;
+    font-weight: 600;
+}
+
+.contact-info a {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: #d10000;
+}
+
+.customer-reviews h3 {
+    color: #2c3e50;
+    margin: 35px 0 35px 0;
+    text-align: center;
+}
+
+.reviews-list {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.review-card {
+    background-color: #f0f8ff;
+    padding: 20px 25px 30px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 0 5px #ff0000;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #333;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #ff0000;
+}
+
+.reviewer-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: none;
+    margin-bottom: 12px;
+    object-fit: cover;
+}
+
+.reviewer-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #e92222;
+}
+
+.review-text {
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #555;
+}
+
+.admins-description {
+    margin-top: 40px;
+}
+
+.admins-description h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;    
+}
+
+.admins-list {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.admin-card {
+    text-align: center;
+    width: 180px;
+}
+
+.admin-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    object-fit: cover;
+}
+
+.admin-name {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #d35400;
+}
+.more-info{
+    border: 1px solid #000000;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgba(128, 128, 128, 0.205);
+    box-shadow: 1px 1px 8px #d1b5b5;
+}
+.more-info a {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+.more-info a:hover {
+    text-decoration: underline;
+    color: #d10000;
+}
